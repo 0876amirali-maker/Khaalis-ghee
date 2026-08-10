@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Khaalis Ghee | خالص ذائقہ، خالص اعتماد</title>
+
+    <meta name="description" content="Khaalis Ghee - خالص ذائقہ، خالص اعتماد۔ دیسی گھی کے لیے WhatsApp پر آرڈر کریں۔">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, "Noto Nastaliq Urdu", sans-serif;
+            background: #fffdf5;
+            color: #2d2415;
+            line-height: 1.8;
+        }
+
+        header {
+            background: #fff;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #9b6500;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 13px;
+            color: #555;
+            font-weight: normal;
+        }
+
+        .nav-btn {
+            background: #168c45;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            min-height: 520px;
+            padding: 70px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            background: linear-gradient(135deg, #fff8d8, #fffdf5);
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #8a5900;
+            margin-bottom: 12px;
+        }
+
+        .hero h2 {
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: #5d513c;
+            margin-bottom: 28px;
+        }
+
+        .order-btn {
+            display: inline-block;
+            background: #168c45;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 6px 18px rgba(22,140,69,0.25);
+        }
+
+        .hero-image {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: #f4cf58;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 95px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+
+        section {
+            padding: 65px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: #8a5900;
+            margin-bottom: 40px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        }
+
+        .feature-icon {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            color: #8a5900;
+            margin-bottom: 8px;
+        }
+
+        .product {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            border-radius: 22px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+        }
+
+        .product-image {
+            width: 190px;
+            height: 190px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: #f4cf58;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 70px;
+        }
+
+        .product h3 {
+            font-size: 28px;
+            color: #8a5900;
+        }
+
+        .price {
+            font-size: 25px;
+            font-weight: bold;
+            margin: 15px 0;
+            color: #168c45;
+        }
+
+        .reviews {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .review {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+
+        .stars {
+            color: #d99b00;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            background: #fff4c7;
+        }
+
+        .contact p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #2d2415;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 58px;
+            height: 58px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            text-decoration: none;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+            z-index: 200;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 14px 5%;
+            }
+
+            .logo {
+                font-size: 22px;
+            }
+
+            .hero {
+                padding: 50px 5%;
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero h2 {
+                font-size: 23px;
+            }
+
+            .hero-image {
+                width: 250px;
+                height: 250px;
+                font-size: 70px;
+            }
+
+            .features,
+            .reviews {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 50px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Khaalis Ghee
+        <span>خالص ذائقہ، خالص اعتماد</span>
+    </div>
+
+    <a class="nav-btn" href="https://wa.me/923249735729?text=Assalam-o-Alaikum%20Khaalis%20Ghee%20ka%20order%20karna%20hai">
+        آرڈر کریں
+    </a>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Khaalis Ghee</h1>
+
+        <h2>خالص ذائقہ، خالص اعتماد</h2>
+
+        <p>
+            اپنے کھانوں میں دیسی ذائقے اور خوشبو کا لطف اٹھائیں۔
+            Khaalis Ghee آپ کے گھر کے لیے بہترین انتخاب۔
+        </p>
+
+        <a class="order-btn"
+           href="https://wa.me/923249735729?text=Assalam-o-Alaikum%20Khaalis%20Ghee%20ka%20order%20karna%20hai">
+            📱 WhatsApp پر آرڈر کریں
+        </a>
+    </div>
+
+    <div class="hero-image">
+        🫙
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">Khaalis Ghee کیوں؟</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🌾</div>
+            <h3>دیسی ذائقہ</h3>
+            <p>
+                روایتی دیسی ذائقے کو آپ کے کھانے کا حصہ بنانے کی کوشش۔
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">✨</div>
+            <h3>معیاری انتخاب</h3>
+            <p>
+                معیار اور صفائی کو ہماری اولین ترجیح بنایا گیا ہے۔
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">❤️</div>
+            <h3>گھر کا اعتماد</h3>
+            <p>
+                آپ کے خاندان کے لیے ایک قابلِ اعتماد دیسی گھی کا انتخاب۔
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">ہماری پروڈکٹ</h2>
+
+    <div class="product">
+
+        <div class="product-image">
+            🫙
+        </div>
+
+        <h3>خالص دیسی گھی</h3>
+
+        <p>
+            بہترین ذائقے اور خوشبو کے لیے Khaalis Ghee کا انتخاب کریں۔
+        </p>
+
+        <div class="price">
+            قیمت جاننے کے لیے WhatsApp کریں
+        </div>
+
+        <a class="order-btn"
+           href="https://wa.me/923249735729?text=Assalam-o-Alaikum%20Mujhe%20Khaalis%20Ghee%20ki%20price%20maloom%20karni%20hai">
+            قیمت اور آرڈر
+        </a>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">ہمارے صارفین</h2>
+
+    <div class="reviews">
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>بہت اچھا ذائقہ اور خوشبو۔</p>
+            <strong>— صارف</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>گھر کے کھانے کے لیے بہترین انتخاب۔</p>
+            <strong>— صارف</strong>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>اچھا ذائقہ اور بہترین پیکنگ۔</p>
+            <strong>— صارف</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact">
+
+    <h2 class="section-title">آج ہی آرڈر کریں</h2>
+
+    <p>
+        Khaalis Ghee کے بارے میں معلومات یا آرڈر کے لیے WhatsApp پر رابطہ کریں۔
+    </p>
+
+    <a class="order-btn"
+       href="https://wa.me/923249735729?text=Assalam-o-Alaikum%20Khaalis%20Ghee%20ka%20order%20karna%20hai">
+        📲 WhatsApp پر رابطہ کریں
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Khaalis Ghee — All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp-float"
+   href="https://wa.me/923249735729?text=Assalam-o-Alaikum%20Khaalis%20Ghee%20ka%20order%20karna%20hai"
+   aria-label="WhatsApp">
+    ☎
+</a>
+
+</body>
+</html>
